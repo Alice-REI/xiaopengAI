@@ -1,0 +1,13 @@
+# =============================================================
+# 小鹏 AI 出行 Agent (XPeng Mobility-Agent) — conda 环境定义
+# 创建：conda env create -f environment.yml
+# 激活：conda activate xpeng
+# =============================================================
+name: xpeng
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt
