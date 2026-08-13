@@ -1,0 +1,17 @@
+# =============================================================
+# 小鹏 AI 出行 Agent (XPeng Mobility-Agent) — 项目依赖
+# Python >= 3.9 建议 3.10+
+# =============================================================
+
+# ---- LLM 接入层（通义千问 / DashScope）----
+openai>=1.40.0            # 通过 OpenAI 兼容模式调用 DashScope（qwen 系列）
+dashscope>=1.20.0         # DashScope 原生 SDK（备用通道）
+
+# ---- 结构化输出校验 ----
+pydantic>=2.7.0           # 对 LLM 输出的 JSON 编排结果做强类型校验
+
+# ---- 演示界面 ----
+streamlit>=1.36.0         # 双端（车主座舱屏 / Robotaxi 乘客端）可视化演示
+
+# ---- 工具 ----
+python-dotenv>=1.0.0      # 从 .env 读取 DASHSCOPE_API_KEY

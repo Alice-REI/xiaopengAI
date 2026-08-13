@@ -1,0 +1,31 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.dashscope_key
+*.pem
+*.key
+*.crt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime artifacts and local state
+streamlit_server.log
+*.log
+*.wav
+*.mp3
+*.m4a
+.xpeng_profile.json
+
+# Local verification artifacts
+verify*.png
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
